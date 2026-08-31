@@ -1,3 +1,5 @@
+
+
 ## 搜狗细胞词库（.scel）转换工具
 
 ### 简介
@@ -12,7 +14,7 @@
 scel.py [file] [dest]
 ```
 
-输出的 dest 格式为 "词语\t拼音\t优先级"
+输出的 dest 格式为 "词语\t拼音\t优先级"（优先级固定为 1）
 
 参数详解:
 
@@ -31,7 +33,7 @@ print(s.title)
 print(s.category)
 print(s.description)
 print(s.samples)
-print("一共有 %d 个词汇" % len(s.word_list))
+print("一共有 %d 个词汇" % len(s.word_list"))
 print("第一个词是 %s" % str(s.word_list[0]))
 print("一共有 %d 个被删除的词汇" % len(s.del_words))
 ```
@@ -51,4 +53,3 @@ print("一共有 %d 个词汇" % len(s.word_list))
 print("第一个词是 %s" % str(s.word_list[0]))
 print("一共有 %d 个被删除的词汇" % len(s.del_words))
 ```
-
